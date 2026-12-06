@@ -34,13 +34,6 @@ The project is broken down into logical phases to ensure precise control and seq
 *   `Project_File.mpp`: The raw Microsoft Project file. *(Requires MS Project to view).*
 *   `Screenshots/`: High-resolution images of the Gantt chart, Critical Path, and Resource Sheet.
 
----
-## 📸 Screenshots
-*(آپلود اسکرین‌شات‌ها و قرار دادن لینک آن‌ها در اینجا)*
-*   **Gantt Chart & Critical Path:** [Insert Link to Image]
-*   **Resource Sheet:** [Insert Link to Image]
-
----
 ## 🇮🇷 خلاصه فارسی (Persian Summary)
 این مخزن شامل نمونه‌کار برنامه‌ریزی و کنترل پروژه برای ساخت یک ساختمان مسکونی ۲ طبقه (با یک طبقه زیرزمین) است که با استفاده از نرم‌افزار **Microsoft Project (MSP)** تهیه شده است. 
 در این پروژه، **WBS** دقیق، **مسیر بحرانی (CPM)**، تخصیص منابع (نیروی انسانی و ماشین‌آلات) و تقویم کاری پروژه تعریف شده است. مدت زمان کل پروژه **۱۷۷ روز** برنامه‌ریزی شده است.
